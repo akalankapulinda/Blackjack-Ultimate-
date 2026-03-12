@@ -1,3 +1,6 @@
+![Python](https://img.shields.io/badge/Python-3.9+-blue)
+![Tkinter](https://img.shields.io/badge/GUI-Tkinter-green)
+![License](https://img.shields.io/badge/License-MIT-yellow)
 <img width="1920" height="1080" alt="Screenshot (140)" src="https://github.com/user-attachments/assets/dac42d07-29e1-43ce-8170-21a0e709528f" /># Blackjack-Ultimate
 A casino-style Blackjack simulator developed in Python using Tkinter with betting, double down, and split hand features.
 
