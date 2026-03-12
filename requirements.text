@@ -1,0 +1,11 @@
+# =====================================================
+# Blackjack Ultimate - Requirements
+# =====================================================
+# Python Version:
+# Python >= 3.9 recommended
+
+# GUI
+# Tkinter comes bundled with Python standard library
+
+# Image processing for card graphics
+Pillow>=10.0.0,<12.0.0
